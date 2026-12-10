@@ -1,0 +1,21 @@
+# Dataset is ~144 MB (GitHub file limit is 100 MB). Download from Kaggle; see README.
+creditcard.csv
+
+# macOS / Office junk
+.DS_Store
+~$*
+*.tmp
+
+# Local Python / notebook caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pptx_lib/
+.docx_lib/
+*.pyc
+
+# Local helper scratch files
+_*.py
+fig_*.png
+talk_*.png
