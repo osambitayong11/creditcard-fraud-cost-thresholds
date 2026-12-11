@@ -10,7 +10,7 @@ Dataset: [ULB credit-card fraud](https://www.kaggle.com/datasets/mlg-ulb/creditc
 |---|---|
 | `01_explore.ipynb` | Full pipeline: inventory → split → six models → validation thresholds → locked test cost |
 | `Project_Report.docx` | Written report |
-| `fraud_review_threshold.pptx` | 12-minute presentation |
+| `fraud_review_threshold.pptx` | Powerpoint presentation |
 
 `creditcard.csv` is **not** in the repo (≈144 MB; GitHub’s file limit is 100 MB). Put it in this folder before running the notebook.
 
