@@ -8,7 +8,7 @@ Dataset: [ULB credit-card fraud](https://www.kaggle.com/datasets/mlg-ulb/creditc
 
 | File | Role |
 |---|---|
-| `01_explore.ipynb` | Full pipeline: inventory → split → six models → validation thresholds → locked test cost |
+| `Fraud_Detector.ipynb` | Full pipeline: inventory → split → six models → validation thresholds → locked test cost |
 | `Project_Report.docx` | Written report |
 | `Data_Mining_project_presentation.pptx` | Powerpoint presentation |
 
@@ -17,13 +17,13 @@ Dataset: [ULB credit-card fraud](https://www.kaggle.com/datasets/mlg-ulb/creditc
 ## Get the data
 
 1. Download `creditcard.csv` from [Kaggle: mlg-ulb/creditcardfraud](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud).
-2. Place it next to `01_explore.ipynb`.
+2. Place it next to `Fraud_Detector.ipynb`.
 
 ## Setup
 
 ```bash
 python3 -m pip install -r requirements.txt
-jupyter notebook 01_explore.ipynb
+jupyter notebook Fraud_Detector.ipynb
 ```
 
 Use a Python with pandas and scikit-learn (this project was run on Python 3.8).
